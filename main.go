@@ -124,7 +124,7 @@ func showHelp() {
 	categories := []string{"length", "mass"}
 
 	for _, category := range categories {
-		fmt.Printf("\n%s:\n", strings.Title(category))
+		fmt.Printf("\n%s:\n", strings.ToUpper(category))
 
 		for symbol, unit := range unitconv.Units {
 			if unit.Category == category {
