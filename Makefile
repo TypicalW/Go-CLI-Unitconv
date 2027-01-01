@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := build
 
-.PHONY: fmt vet build clean
+.PHONY: fmt vet build clean run test
 
 fmt:
 	go fmt ./...
@@ -14,3 +14,9 @@ build: vet
 clean:
 	@go clean
 	@rm -f main
+
+test:
+	go test ./...
+
+run:
+	go run . init
